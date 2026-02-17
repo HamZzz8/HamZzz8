@@ -7,7 +7,7 @@ Turning complex datasets into engaging visual narratives, one project at a time.
 ---
 
 ### 🔭 What I’m Working On
-* **Current Project:** [Netflix Content Strategy Analysis] — Analyzing production trends and duration optimization using Python.
+* **Current Project:** Netflix Content Strategy Analysis & European Football Performance Analysis — Analyzing production trends and duration optimization using Python.
 * **University major:** Pursuing a Bachelor's in **Data Analytics** at Università Vanvitelli.
 * **Always Learning:** Deepening my knowledge in Machine Learning and Cloud Computing (DevOps).
 
